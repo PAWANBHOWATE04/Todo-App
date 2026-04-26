@@ -1,0 +1,10 @@
+.container{
+    border: 2px solid black;
+    width: 40vw;
+    height: 40vh;
+    padding: 10px;
+    
+}
+h1{
+    margin-left: 10vw;
+}
